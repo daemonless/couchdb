@@ -1,11 +1,11 @@
 {
-  "generated": "2026-11-18T12:42:19Z",
+  "generated": "2026-12-01T09:47:44Z",
   "image": "couchdb",
   "tags": {
     "pkg-aarch64": {
       "app_version": "3.5.2_5",
       "arch": "aarch64",
-      "generated": "2026-11-18T12:40:26Z",
+      "generated": "2026-12-01T09:46:03Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -77,7 +77,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-libarchive",
-            "version": "15.1"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -105,7 +105,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-libldns",
-            "version": "15.1"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -147,14 +147,14 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-openssl",
-            "version": "15.1"
+            "version": "15.1p7"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-openssl-lib",
-            "version": "15.1p4"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -168,7 +168,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-pkg-bootstrap",
-            "version": "15.1"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -189,7 +189,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p6"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -224,7 +224,7 @@
               "CDDL-1.0"
             ],
             "name": "FreeBSD-zfs-lib",
-            "version": "15.1p1"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -238,7 +238,7 @@
               "PD"
             ],
             "name": "FreeBSD-zoneinfo",
-            "version": "15.1p5"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -252,7 +252,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.132"
+            "version": "3.134"
           },
           {
             "licenses": [
@@ -264,6 +264,13 @@
             ],
             "name": "couchdb3",
             "version": "3.5.2_5"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "dsu",
+            "version": "0.1.1"
           },
           {
             "licenses": [
@@ -302,6 +309,13 @@
           },
           {
             "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "pkg-slim",
+            "version": "0.1.3"
+          },
+          {
+            "licenses": [
               "MPL20"
             ],
             "name": "spidermonkey128",
@@ -319,7 +333,7 @@
       "source": "pkg",
       "summary": {
         "dotnet": 0,
-        "freebsd": 42,
+        "freebsd": 44,
         "go": 0,
         "java": 0,
         "node": 0,
@@ -327,13 +341,13 @@
         "python": 0,
         "ruby": 0,
         "rust": 0,
-        "total": 42
+        "total": 44
       }
     },
     "pkg-latest-aarch64": {
       "app_version": "3.5.3",
       "arch": "aarch64",
-      "generated": "2026-11-18T12:40:29Z",
+      "generated": "2026-12-01T09:46:07Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -405,7 +419,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-libarchive",
-            "version": "15.1"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -433,7 +447,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-libldns",
-            "version": "15.1"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -475,14 +489,14 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-openssl",
-            "version": "15.1"
+            "version": "15.1p7"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-openssl-lib",
-            "version": "15.1p4"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -496,7 +510,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-pkg-bootstrap",
-            "version": "15.1"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -517,7 +531,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p6"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -552,7 +566,7 @@
               "CDDL-1.0"
             ],
             "name": "FreeBSD-zfs-lib",
-            "version": "15.1p1"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -566,7 +580,7 @@
               "PD"
             ],
             "name": "FreeBSD-zoneinfo",
-            "version": "15.1p5"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -580,7 +594,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.132"
+            "version": "3.134"
           },
           {
             "licenses": [
@@ -595,7 +609,15 @@
           },
           {
             "licenses": [
-              "ICU"
+              "BSD2CLAUSE"
+            ],
+            "name": "dsu",
+            "version": "0.1.1"
+          },
+          {
+            "licenses": [
+              "BSD-3-Clause",
+              "Unicode-3.0"
             ],
             "name": "icu",
             "version": "76.1,1"
@@ -612,7 +634,7 @@
               "MPL20"
             ],
             "name": "nspr",
-            "version": "4.39"
+            "version": "4.41"
           },
           {
             "licenses": [
@@ -626,14 +648,21 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.0"
+            "version": "2.9.3"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "pkg-slim",
+            "version": "0.1.3"
           },
           {
             "licenses": [
               "MPL20"
             ],
             "name": "spidermonkey128",
-            "version": "128.14.0_9"
+            "version": "128.14.0_10"
           }
         ],
         "go": [],
@@ -647,7 +676,7 @@
       "source": "pkg",
       "summary": {
         "dotnet": 0,
-        "freebsd": 42,
+        "freebsd": 44,
         "go": 0,
         "java": 0,
         "node": 0,
@@ -655,7 +684,7 @@
         "python": 0,
         "ruby": 0,
         "rust": 0,
-        "total": 42
+        "total": 44
       }
     }
   }
