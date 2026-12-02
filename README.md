@@ -18,13 +18,32 @@ Seamless multi-primary syncing JSON document database with an HTTP API, MapReduc
 | **Source** | [https://github.com/apache/couchdb](https://github.com/apache/couchdb) |
 | **Website** | [https://couchdb.apache.org/](https://couchdb.apache.org/) |
 
-## Version Tags
-| Tag | Description | Best For |
-| :--- | :--- | :--- |
-| `latest` / `pkg` | **FreeBSD Quarterly**. Uses stable, tested packages. | Most users — recommended. |
-| `pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
+## First run and Fauxton UI
+
+CouchDB 3.x requires an administrator account. Set `COUCHDB_USER` and
+`COUCHDB_PASSWORD` before first start; CouchDB hashes the password in place
+in `/config/etc/local.ini` on boot. If `COUCHDB_PASSWORD` is omitted,
+a random password is generated on first start and written to
+`/config/admin_password` (mode `0600`).
+
+Sign in to the Fauxton web interface at `http://<host>:5984/_utils/`.
+
+## Configuration and persistence
+
+Both database shards (`/config/data`) and configuration files
+(`/config/etc/local.ini`, `/config/etc/local.d/*.ini`, and
+`/config/etc/vm.args`) live under `/config`, so settings changed through
+Fauxton or `/_config` (such as CORS rules for PouchDB or Obsidian LiveSync)
+persist across container upgrades without extra bind mounts.
+
+`COUCHDB_SINGLE_NODE=true` is enabled by default so standalone deployments
+create `_users` and `_replicator` automatically on first boot. For a
+multi-node cluster, set `COUCHDB_SINGLE_NODE=false`, `NODENAME`, and a
+shared `COUCHDB_ERLANG_COOKIE`, and publish ports `4369` (`epmd`) and
+`9100` alongside `5984`.
 
 ## Prerequisites
+
 Before deploying, ensure your host environment is ready. See the [Quick Start Guide](https://daemonless.io/guides/quick-start) for host setup instructions.
 
 ## Deployment
@@ -121,6 +140,14 @@ Save the files above, then run `appjail-director up`.
 >
 > To avoid exposing ports, just remove the `expose` option in your `appjail-director.yml` or from your command-line arguments.
 
+### Fjord
+
+Install and manage **CouchDB** on FreeBSD with [fjord](https://fjord.daemonless.io):
+
+```bash
+fjord install couchdb
+```
+
 ### Bastille
 
 > [!WARNING]
@@ -175,30 +202,11 @@ Open `http://<server>:5984` from another machine (the server's own browser can't
 |------|----------|-------------|
 | `5984` | TCP | HTTP API and Fauxton web UI (/_utils/) |
 
-## First run and Fauxton UI
-
-CouchDB 3.x requires an administrator account. Set `COUCHDB_USER` and
-`COUCHDB_PASSWORD` before first start; CouchDB hashes the password in place
-in `/config/etc/local.ini` on boot. If `COUCHDB_PASSWORD` is omitted,
-a random password is generated on first start and written to
-`/config/admin_password` (mode `0600`).
-
-Sign in to the Fauxton web interface at `http://<host>:5984/_utils/`.
-
-## Configuration and persistence
-
-Both database shards (`/config/data`) and configuration files
-(`/config/etc/local.ini`, `/config/etc/local.d/*.ini`, and
-`/config/etc/vm.args`) live under `/config`, so settings changed through
-Fauxton or `/_config` (such as CORS rules for PouchDB or Obsidian LiveSync)
-persist across container upgrades without extra bind mounts.
-
-`COUCHDB_SINGLE_NODE=true` is enabled by default so standalone deployments
-create `_users` and `_replicator` automatically on first boot. For a
-multi-node cluster, set `COUCHDB_SINGLE_NODE=false`, `NODENAME`, and a
-shared `COUCHDB_ERLANG_COOKIE`, and publish ports `4369` (`epmd`) and
-`9100` alongside `5984`.
-
+## Version Tags
+| Tag | Description | Best For |
+| :--- | :--- | :--- |
+| `latest` / `pkg` | **FreeBSD Quarterly**. Uses stable, tested packages. | Most users — recommended. |
+| `pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
 
 **Architectures:** amd64, aarch64
 **User:** `bsd` (UID/GID via PUID/PGID, defaults to 1000:1000)
