@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-03T00:34:31Z",
+  "generated": "2026-12-04T11:20:37Z",
   "image": "couchdb",
   "tags": {
     "pkg-aarch64": {
       "app_version": "3.5.2_5",
       "arch": "aarch64",
-      "generated": "2026-12-03T00:32:54Z",
+      "generated": "2026-12-04T11:18:20Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -345,9 +345,9 @@
       }
     },
     "pkg-latest-aarch64": {
-      "app_version": "3.5.3",
+      "app_version": "3.5.3_2",
       "arch": "aarch64",
-      "generated": "2026-12-03T00:32:58Z",
+      "generated": "2026-12-04T11:18:24Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -605,7 +605,7 @@
               "WTFPL"
             ],
             "name": "couchdb3",
-            "version": "3.5.3"
+            "version": "3.5.3_2"
           },
           {
             "licenses": [
@@ -620,7 +620,7 @@
               "Unicode-3.0"
             ],
             "name": "icu",
-            "version": "76.1,1"
+            "version": "76.1_1,1"
           },
           {
             "licenses": [
@@ -634,7 +634,7 @@
               "MPL20"
             ],
             "name": "nspr",
-            "version": "4.41"
+            "version": "4.41_1"
           },
           {
             "licenses": [
@@ -648,7 +648,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.3"
+            "version": "2.9.4"
           },
           {
             "licenses": [
