@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-15T15:10:33Z",
+  "generated": "2026-12-19T09:54:19Z",
   "image": "couchdb",
   "tags": {
     "pkg-amd64": {
       "app_version": "3.5.3_2",
       "arch": "amd64",
-      "generated": "2026-12-13T22:43:47Z",
+      "generated": "2026-12-19T09:37:54Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -347,7 +347,7 @@
     "pkg-latest-amd64": {
       "app_version": "3.5.3_3",
       "arch": "amd64",
-      "generated": "2026-12-15T15:09:44Z",
+      "generated": "2026-12-19T09:48:46Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -662,7 +662,7 @@
               "MPL20"
             ],
             "name": "spidermonkey128",
-            "version": "128.14.0_10"
+            "version": "128.14.0_11"
           }
         ],
         "go": [],
