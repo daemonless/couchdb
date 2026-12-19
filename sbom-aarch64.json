@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-19T09:41:32Z",
+  "generated": "2026-12-19T12:18:28Z",
   "image": "couchdb",
   "tags": {
     "pkg-aarch64": {
       "app_version": "3.5.3",
       "arch": "aarch64",
-      "generated": "2026-12-19T09:39:44Z",
+      "generated": "2026-12-19T12:16:34Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -347,7 +347,7 @@
     "pkg-latest-aarch64": {
       "app_version": "3.5.3_3",
       "arch": "aarch64",
-      "generated": "2026-12-19T09:39:49Z",
+      "generated": "2026-12-19T12:16:39Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
