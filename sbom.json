@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T09:54:19Z",
+  "generated": "2026-12-23T13:49:29Z",
   "image": "couchdb",
   "tags": {
     "pkg-amd64": {
@@ -345,9 +345,9 @@
       }
     },
     "pkg-latest-amd64": {
-      "app_version": "3.5.3_3",
+      "app_version": "3.5.4_1",
       "arch": "amd64",
-      "generated": "2026-12-19T09:48:46Z",
+      "generated": "2026-12-23T13:48:50Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -605,7 +605,7 @@
               "WTFPL"
             ],
             "name": "couchdb3",
-            "version": "3.5.3_3"
+            "version": "3.5.4_1"
           },
           {
             "licenses": [
