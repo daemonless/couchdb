@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-23T14:34:47Z",
+  "generated": "2026-12-25T10:53:56Z",
   "image": "couchdb",
   "tags": {
     "pkg-aarch64": {
-      "app_version": "3.5.3",
+      "app_version": "3.5.3_2",
       "arch": "aarch64",
-      "generated": "2026-12-23T14:31:57Z",
+      "generated": "2026-12-25T10:52:10Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -263,7 +263,7 @@
               "WTFPL"
             ],
             "name": "couchdb3",
-            "version": "3.5.3"
+            "version": "3.5.3_2"
           },
           {
             "licenses": [
@@ -347,7 +347,7 @@
     "pkg-latest-aarch64": {
       "app_version": "3.5.3_3",
       "arch": "aarch64",
-      "generated": "2026-12-23T14:32:02Z",
+      "generated": "2026-12-25T10:52:15Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -662,7 +662,7 @@
               "MPL20"
             ],
             "name": "spidermonkey128",
-            "version": "128.14.0_10"
+            "version": "128.14.0_11"
           }
         ],
         "go": [],
