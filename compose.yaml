@@ -12,6 +12,9 @@ x-daemonless:
   mlock: false
   appjail: true
   community: "Discord:https://discord.gg/Kb9tkhecZT"
+  login:
+    user: "${COUCHDB_USER:-admin}"
+    password: "${COUCHDB_PASSWORD}"
 
   docs:
     env:
@@ -27,7 +30,7 @@ x-daemonless:
         level: primary
       COUCHDB_SINGLE_NODE:
         desc: "Automatically create _users and _replicator system databases on startup (set false for multi-node cluster setup)"
-        type: boolean
+        type: bool
         optional: true
         level: options
       COUCHDB_SECRET:
